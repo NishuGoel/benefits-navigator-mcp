@@ -1,0 +1,23 @@
+{
+  "name": "benefits-navigator-mcp",
+  "version": "0.1.0",
+  "description": "Remote MCP server that helps people in Germany find social benefits they may be entitled to",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "node src/check.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.1"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  }
+}
